@@ -6,3 +6,4 @@ const attendantSchema = new mongoose.Schema({
 }, { timestamps: true });
 
 module.exports = mongoose.model('Attendant', attendantSchema);
+
