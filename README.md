@@ -137,28 +137,39 @@ POST /api/authors
 Content-Type: application/json
 
 {
-  "name": "J.K. Rowling",
-  "bio": "British author"
+        "name": "DAVID O. MATTHEW",
+        "bio": "Resourceful and Dedicated professional, with extensive knowledge in process",
 }
+
+### Response 201 created
+    {
+        "_id": "69c29f06b1cf2c430316ed06",
+        "name": "DAVID O. MATTHEW",
+        "bio": "Resourceful and Dedicated professional, with extensive knowledge in process",
+        "createdAt": "2026-03-24T14:26:14.756Z",
+        "updatedAt": "2026-03-24T14:26:14.756Z",
+        "__v": 0
+    },
 
 ### Create a Book
 POST /api/books
 Content-Type: application/json
 
 {
-  "title": "Harry Potter and the Philosopher's Stone",
-  "author": "<author-id>",
-  "isbn": "9780747532699",
+  "title": "THE GOD'S ARE TO BE BLAME",
+  "isbn": "Unique ISBN",
+  "authors": [[]
 }
+
 
 ### Create a Student
 POST /api/students
 Content-Type: application/json
 
 {
-  "name": "John Doe",
-  "email": "john@example.com",
-  "studentId": "STU001"
+        "name": "Chukwudi Okoro",
+        "email": "chukwudi.okoro@university.edu",
+        "studentId": "STU20260002"
 }
 
 ### Borrow a Book
